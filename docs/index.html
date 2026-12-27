@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>convert — Interactive Conversion Playground</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>convert</h1>
+    <p>Universal type-x to type-y converter. Try it in your browser.</p>
+    <p class="api-status" id="apiStatus">Connecting to API...</p>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="input-section">
+        <h2>1. Upload a file</h2>
+        <div id="dropZone" class="drop-zone">
+          <p>Drop a file here or click to browse</p>
+          <input type="file" id="fileInput" hidden>
+        </div>
+        <div id="fileInfo" class="file-info"></div>
+      </section>
+
+      <section class="convert-section">
+        <h2>2. Choose target format</h2>
+        <div id="formatGrid" class="format-grid"></div>
+        <div class="cli-command">
+          <code id="cliCommand"></code>
+          <button id="copyBtn" class="copy-btn">Copy</button>
+        </div>
+      </section>
+
+      <section class="output-section">
+        <h2>3. Output</h2>
+        <div id="output" class="output"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>Powered by <a href="https://github.com/Aldo-f/convert">convert</a> CLI</p>
+    <p>API: <code>api.convert.aldof.duckdns.org</code></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
